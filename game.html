@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic-Tac-Toe Web App</title>
+  <link rel="stylesheet" href="game.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="card">
+      <div class="status" id="status">
+        <div>
+          <div class="sub">Status</div>
+          <strong id="statusText">X to move</strong>
+        </div>
+        <div class="score">
+          <div class="pill" id="scoreX">X: 0</div>
+          <div class="pill" id="scoreO">O: 0</div>
+          <div class="pill" id="scoreDraw">Draws: 0</div>
+        </div>
+      </div>
+      <div id="board" class="board" aria-label="Tic Tac Toe board"></div>
+    </div>
+
+    <aside class="sidebar">
+      <div class="card">
+        <h1>Play Options</h1>
+        <div class="sub">Choose mode, difficulty, and who starts.</div>
+
+        <div class="row" style="margin-top:10px">
+          <div class="sub" style="min-width:86px">Mode</div>
+          <div class="seg">
+            <button id="modePVP" class="active">Human vs Human</button>
+            <button id="modeAI">Human vs AI</button>
+          </div>
+        </div>
+
+        <div class="row" id="difficultyRow">
+          <div class="sub" style="min-width:86px">AI Level</div>
+          <div class="seg">
+            <button id="diffEasy" class="active">Easy</button>
+            <button id="diffHard">Hard</button>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="sub" style="min-width:86px">Starter</div>
+          <div class="seg">
+            <button id="startX" class="active">X</button>
+            <button id="startO">O</button>
+          </div>
+        </div>
+
+        <div class="row" style="margin-top:4px">
+          <button id="reset" class="btn">Reset Game</button>
+          <button id="clearScore" class="btn secondary">Clear Score</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h1>How to Win</h1>
+        <div class="sub">Get three in a row: horizontally, vertically, or diagonally.</div>
+        <div class="sub" style="margin-top:10px">Tip: Hard AI uses the Minimax algorithm and cannot be beaten.</div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
